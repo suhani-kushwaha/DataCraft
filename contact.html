@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DataCraft | Contact</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Data<span>Craft</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container page-section">
+    <h1 class="sec-title">Contact Me</h1>
+    <p class="sec-sub">Open to internships, AI/data roles, and project collaborations</p>
+    <div class="card" style="max-width: 620px;">
+      <form action="https://formspree.io/f/xaejqlvo" method="POST" style="display: grid; gap: 14px;">
+        <div>
+          <label style="display: block; margin-bottom: 6px; font-size: 0.9rem;">Your Name</label>
+          <input type="text" name="name" required placeholder="Enter your name"
+            style="width: 100%; padding: 11px 14px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--text);" />
+        </div>
+        <div>
+          <label style="display: block; margin-bottom: 6px; font-size: 0.9rem;">Your Email</label>
+          <input type="email" name="email" required placeholder="Enter your email"
+            style="width: 100%; padding: 11px 14px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--text);" />
+        </div>
+        <div>
+          <label style="display: block; margin-bottom: 6px; font-size: 0.9rem;">Message</label>
+          <textarea name="message" rows="4" required placeholder="Write your message..."
+            style="width: 100%; padding: 11px 14px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--text); resize: vertical;"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="border: none; cursor: pointer; width: fit-content;">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">DataCraft • Built with HTML & CSS</div>
+  </footer>
+</body>
+</html>
